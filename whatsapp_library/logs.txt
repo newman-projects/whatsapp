@@ -1,0 +1,3 @@
+
+Chrome driver started successfully (headless=True). - 10/11/2025 23:34:40
+Navigated to WhatsApp Web. - 10/11/2025 23:34:43
